@@ -1,0 +1,38 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  background-color: #f9f9f9;
+  margin: 40px;
+}
+
+h1 {
+  color: #0078d7;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  background-color: #0078d7;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005a9e;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eaf3ff;
+  padding: 8px;
+  margin: 5px auto;
+  width: 200px;
+  border-radius: 5px;
+}
